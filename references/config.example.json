@@ -1,0 +1,9 @@
+{
+  "browser": "edge",
+  "start_url": "",
+  "output_file": "scraped_content.md",
+  "wait_timeout": 10,
+  "auto_switch_new_window": true,
+  "markdown_heading_level": 3,
+  "shortcuts": {}
+}

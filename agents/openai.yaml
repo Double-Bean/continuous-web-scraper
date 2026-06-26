@@ -1,0 +1,4 @@
+interface:
+  display_name: "连续网页采集"
+  short_description: "配置 XPath 快捷键后连续采集网页内容"
+  default_prompt: "Use $continuous-web-scraper to collect content from multiple webpages into Markdown."
